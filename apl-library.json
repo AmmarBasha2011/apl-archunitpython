@@ -3,7 +3,7 @@
  "package": "archunitpython",
  "version": "1.0.0",
  "title": "مكتبة archunitpython للغة APL",
- "description": "مكتبة archunitpython للغة APL. كلمات عربية للغة APL تلف حزمة archunitpython.",
+ "description": "اختبار معمارية مشروع بايثون بأسماء عربية: قواعد التبعيات، وكشف الدورات، وتحميل القواعد من ملف.",
  "entry": "archunitpython_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
